@@ -10,23 +10,23 @@ class Plugbay < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mihaicrisan04/plugbay/releases/download/v0.3.0/plugbay-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "7591782ff2b8cfd73105f8af78626f531402fdb5720f01af0f3b2491989c1883"
+      url "https://github.com/mihaicrisan04/plugbay/releases/download/v0.3.1/plugbay-v0.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "261317e1bcada096e3eba152d692fee6d719027e8207e7a3b9797a1869382148"
     end
     on_intel do
-      url "https://github.com/mihaicrisan04/plugbay/releases/download/v0.3.0/plugbay-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "11e31965a13c9d89343e98f8c44cd5d5c9062112d13984764ef26f699421638b"
+      url "https://github.com/mihaicrisan04/plugbay/releases/download/v0.3.1/plugbay-v0.3.1-x86_64-apple-darwin.tar.gz"
+      sha256 "43fe3a8abe9092759ad11415b7c6d47d39083104a863830f19ef2e7820acc237"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mihaicrisan04/plugbay/releases/download/v0.3.0/plugbay-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8216d4c6b9260450fc2f40b17761a53c606799ea37df19e16602b7a1ad26efee"
+      url "https://github.com/mihaicrisan04/plugbay/releases/download/v0.3.1/plugbay-v0.3.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ee91ff6cd17d62763779d8b5ab4fdd4fb83e1081559b155ba1ae5a6f9a190ab1"
     end
     on_intel do
-      url "https://github.com/mihaicrisan04/plugbay/releases/download/v0.3.0/plugbay-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "92b4b8e2006c246aaae381f4f47f34f7e03992cd12e9b8696725a143ebb6a6fb"
+      url "https://github.com/mihaicrisan04/plugbay/releases/download/v0.3.1/plugbay-v0.3.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "568aa668ca60dd3d19e52483c1ff15088845ac391b5e55a750194cd503cc5b56"
     end
   end
 
